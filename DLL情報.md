@@ -31,6 +31,8 @@
   * 非ランタイムでScriptableObject化したリソースを読み込む場合は必要ないと思う。
 * ベースパス/Elin_Data/Managed/Plugins.Dungeon.dll
   * ダンジョンとかマップとかの生成機能が入ってる？不明
+* ベースパス/Elin_Data/Managed/Plugins.Sound.dll
+  * SE再生など。本体組み込みのSEを鳴らしたければこれ。  
  
 # ■dllの展開方法
 ILSpyの左ペインにDLLを放り込んで、DLL名を右クリック -> [Save Code] で .csproj が吐ける。
